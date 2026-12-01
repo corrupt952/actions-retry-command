@@ -78,7 +78,7 @@ Unlike other retry actions that only stream output to the log, this action captu
 - uses: corrupt952/actions-retry-command@v2
   with:
     command: ./deploy.sh
-    retry_on_exit_code: '1,2'
+    retry_on_exit_code: "1,2"
     max_attempts: 3
 ```
 
@@ -130,7 +130,7 @@ The `retry_interval` input accepts arithmetic expressions with access to `attemp
   with:
     command: curl https://example.com/health
     max_attempts: 5
-    retry_interval: 'min(2 ^ attempt, 60)'
+    retry_interval: "min(2 ^ attempt, 60)"
 ```
 
 ## Migration from v1

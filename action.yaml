@@ -1,45 +1,45 @@
-name: 'Retry Command'
-description: 'Retries a shell command on failure with real-time output streaming'
-author: 'corrupt952'
+name: "Retry Command"
+description: "Retries a shell command on failure with real-time output streaming"
+author: "corrupt952"
 
 branding:
-  icon: 'refresh-cw'
-  color: 'blue'
+  icon: "refresh-cw"
+  color: "blue"
 
 inputs:
   command:
-    description: 'The command to execute'
+    description: "The command to execute"
     required: true
   working_directory:
-    description: 'Working directory for command execution'
+    description: "Working directory for command execution"
     required: false
-    default: ''
+    default: ""
   max_attempts:
-    description: 'Maximum number of retry attempts'
+    description: "Maximum number of retry attempts"
     required: false
-    default: '5'
+    default: "5"
   retry_interval:
-    description: 'Seconds to wait between retries. Supports expressions (e.g., attempt * 2, 5 + random(10))'
+    description: "Seconds to wait between retries. Supports expressions (e.g., attempt * 2, 5 + random(10))"
     required: false
-    default: '5'
+    default: "5"
   timeout:
-    description: 'Per-attempt timeout in seconds (empty = no timeout)'
+    description: "Per-attempt timeout in seconds (empty = no timeout)"
     required: false
-    default: ''
+    default: ""
   shell:
-    description: 'Shell to use for command execution (bash, sh)'
+    description: "Shell to use for command execution (bash, sh)"
     required: false
-    default: 'bash'
+    default: "bash"
   retry_on_exit_code:
-    description: 'Comma-separated exit codes that trigger retry (empty = any non-zero)'
+    description: "Comma-separated exit codes that trigger retry (empty = any non-zero)"
     required: false
-    default: ''
+    default: ""
 
 outputs:
   exit_code:
-    description: 'Exit code of the last command execution'
+    description: "Exit code of the last command execution"
   result:
-    description: 'Combined stdout and stderr of the last command execution'
+    description: "Combined stdout and stderr of the last command execution"
 
 runs:
   using: node24

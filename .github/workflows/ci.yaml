@@ -188,7 +188,7 @@ jobs:
         uses: $/
         with:
           command: exit 42
-          retry_on_exit_code: '1,2'
+          retry_on_exit_code: "1,2"
           max_attempts: 3
           retry_interval: 0
 
